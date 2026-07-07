@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-scroll: scroll 15s linear infinite;
+
+  @keyframes scroll {
+    from {
+      transform: translateX(0);
+    }
+    to {
+    transform: translateX(-70%);
+}
+  }
+}
+.animate-scroll:hover {
+
+  animation-play-state: paused;
+
+}
+#right::-webkit-scrollbar {
+  display: none;
+}
+#right {
+
+  scrollbar-width: none;
+
+  -ms-overflow-style: none;
+
+}
