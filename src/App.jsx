@@ -1,6 +1,7 @@
 import React from 'react'
 import Section1 from './components/section1/Section1'
-import Section2 from './components/section2/Section2'
+
+import PhoneButton from "./components/section1/PhoneButton"
 
 const App = () => {
   const users=[
@@ -38,6 +39,7 @@ const App = () => {
   return (
     <div>
       <Section1 users={users}/>
+      <PhoneButton/>
     </div>
   )
 }
